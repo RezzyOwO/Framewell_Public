@@ -1,5 +1,11 @@
 # 📝 Changelog
 
+## 0.17.0 · December 2026
+
+- 🐞 **Report a problem.** A new button in Settings and on every error message, and an offer to send a report after a crash. You can see exactly what's sent.
+- 📣 **Messages from the website.** News and update reminders show as a small banner.
+- 📊 **Anonymous usage counts.** Time in the app and export counts, never files or pictures. You can turn it off in Settings.
+
 ## 0.16.0 · December 2026
 
 The big one: Framewell is rebuilt from the ground up in Rust.

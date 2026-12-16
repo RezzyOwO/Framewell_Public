@@ -165,7 +165,11 @@ Framewell never uploads your photos, videos, projects or anything you make with 
 | Your PC's name (for example "GAMING-PC") | So you can tell your PCs apart if you ever need to free a slot |
 | The Framewell version | So I know which versions are still in use and when it's safe to drop old ones |
 
-Like any website, the server also sees your IP address while it answers. What comes back is a small signed pass that lets Framewell run offline for up to 7 days, plus the Discord name and avatar linked to your key for the account card. Nothing else is collected. There are no ads, no tracking and no analytics, and nothing is sold or shared.
+Like any website, the server also sees your IP address while it answers. What comes back is a small signed pass that lets Framewell run offline for up to 7 days, plus the Discord name and avatar linked to your key for the account card. There are no ads, and nothing is sold or shared.
+
+**vrchat.rezzyowo.net, anonymous usage counts.** While Framewell is open, it checks in when it starts, every 15 minutes, and when it closes. Each check-in carries your signed pass (so it counts for your key), a random ID for that launch, the Framewell and Windows version, which workspace is open, how long the window was in front, and counts like how many photos or GIFs you exported and in which format. It never includes file names, folders or pictures. You can turn it off in Settings → License → **Send anonymous usage counts**. The reply can carry a short message from me, like news or an update reminder, which shows as a banner.
+
+**vrchat.rezzyowo.net, problem reports, only when you send one.** A report holds what you write, the error you saw, the Framewell and Windows version, and, if you leave **Include technical details** on, the recent errors and crash details. Your Windows user folder name and PC name are hidden. Reports are only sent automatically if you turn on **Send error reports automatically** in Settings (off by default).
 
 **GitHub, to check for updates.** Framewell asks this repo's releases page whether a newer version exists and downloads it from there. GitHub handles that request like any other download.
 
