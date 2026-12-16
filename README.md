@@ -98,6 +98,50 @@ Exports go to `Pictures\Framewell Pictures` and `Videos\Framewell Videos`, in a 
 
 You need Windows 10 or 11 (64-bit) and the Microsoft Edge WebView2 Runtime. Windows 11 already has it, and the installer tells you if it's missing.
 
+## ❓ FAQ
+
+<details>
+<summary><b>Windows says "Windows protected your PC" when I run the installer</b></summary>
+
+The installer isn't code-signed yet, so SmartScreen warns about it. Click **More info**, then **Run anyway**. Only download Framewell from the project page or this repo's releases.
+</details>
+
+<details>
+<summary><b>Can I use my key on another PC?</b></summary>
+
+Each key works on a limited number of PCs. If you hit the limit, remove an old PC from your account on vrchat.rezzyowo.net or ask me on Discord.
+</details>
+
+<details>
+<summary><b>Does it work offline?</b></summary>
+
+Yes. Framewell checks your key about once a day when you're online. Without internet it keeps working for up to 7 days, then it needs to go online once to check again.
+</details>
+
+<details>
+<summary><b>I'm on an older version. Do I lose my settings?</b></summary>
+
+No. Framewell updates itself, and your settings, presets, watermarks and projects stay where they are.
+</details>
+
+<details>
+<summary><b>Where are my files?</b></summary>
+
+Exports go to `Pictures\Framewell Pictures` and `Videos\Framewell Videos` unless you picked other folders. Settings, presets and recovery files are in `%APPDATA%\Framewell\Data`. Uninstalling keeps that folder.
+</details>
+
+<details>
+<summary><b>Mac or Linux?</b></summary>
+
+Not right now. Framewell runs on Windows 10 and 11 (64-bit).
+</details>
+
+<details>
+<summary><b>I found a bug or have an idea</b></summary>
+
+Open an [issue](https://github.com/RezzyOwO/Framewell_Public/issues/new/choose) or tell me on [Discord](https://discord.gg/yU4qyZxZmV). The full release history is in the [changelog](CHANGELOG.md).
+</details>
+
 ## 🤝 Who gets access
 
 Framewell is my personal program and I don't sell it. It's free and non-commercial, and I share it with friends and people I pick. Supporting me on [Patreon](https://www.patreon.com/cw/RezzyOwO) makes it more likely you'll get access, but it isn't a guarantee. Please keep your key to yourself.

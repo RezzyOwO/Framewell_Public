@@ -1,0 +1,60 @@
+name: 🐛 Bug report
+description: Something in Framewell doesn't work the way it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please never post your license key here.
+  - type: input
+    id: version
+    attributes:
+      label: Framewell version
+      description: You can find it in Settings.
+      placeholder: "0.16.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options:
+        - Photos
+        - Watermarks
+        - Export
+        - GIF Studio
+        - VRChat Gallery
+        - Projects or recovery
+        - License key or account
+        - Updates or installer
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open GIF Studio
+        2. Import a 30 s MP4
+        3. Pick the Discord HQ preset
+        4. ...
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or files
+      description: Drag in a screenshot, a short screen recording, or the file that causes the problem if you're OK sharing it.
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 24H2"
