@@ -1,0 +1,21 @@
+[package]
+name = "vips-compat"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "LGPL-3.0-or-later"
+description = "libvips 8.18 and libheif 1.23.5 arithmetic, translated to Rust for Framewell (LGPL, loaded as a DLL)"
+
+[lib]
+name = "vips_compat"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+image = { version = "0.25", default-features = false }
+
+[dev-dependencies]
+libc = "0.2"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }

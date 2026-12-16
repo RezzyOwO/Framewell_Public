@@ -1,0 +1,104 @@
+![Framewell](assets/banner.png)
+
+<h1 align="center">Framewell</h1>
+
+<p align="center">
+  Photo editing and GIF making for VRChat pictures and clips, in one Windows app.<br>
+  <a href="https://vrchat.rezzyowo.net/projects/framewell"><b>Get Framewell</b></a> · <a href="https://discord.gg/yU4qyZxZmV">Discord</a>
+</p>
+
+<!-- SCREENSHOT: Photos editor with a real VRChat picture -->
+
+I made Framewell because finishing a batch of VRChat photos used to take four tools: an editor, a watermark step, a GIF website and something to strip metadata. Then I'd export everything again because Discord said the file was too big. Now it's one app, and it handles most of that busywork for you.
+
+## Where it saves time
+
+| Before | With Framewell |
+| --- | --- |
+| Editing and watermarking every photo one at a time | Edit one and apply it to the rest. The watermark goes in the right spot on portrait and landscape shots |
+| Export, too big for Discord, lower the quality, export again | Pick a size like 10 MB and it finds the best quality that fits before you save |
+| Fighting a GIF website and getting a blurry 40 MB file back | Trim, add captions and export with a Discord or X preset that already knows the limits |
+| Forgetting to remove GPS and camera info before posting | Metadata is removed by default, and you can see what was in there |
+| Clicking through `Pictures\VRChat` one month at a time | The gallery finds all your VRChat photos on every drive |
+| Losing your edits when the app closes | Autosave brings the whole session back |
+
+## Photos
+
+<!-- SCREENSHOT: Photos editor -->
+
+You get light, color, detail and 8-color HSL controls, and every slider has its own reset. Each photo keeps its own edits, or you can copy one look onto the whole set. There's a before/after slider and a 100% zoom at full resolution, and you can save a before/after image or a small slider page to share. Save the looks you like and reuse them on the next batch.
+
+## Watermarks
+
+Use an image (PNG, JPEG, or SVG, which stays sharp at any size) or plain text. Drag it where you want it or snap it to one of 9 positions, then set the margin, size and opacity. Framewell remembers where you put it on portrait, landscape and square photos, so new imports come in already placed. Your logos stay in a library for next time.
+
+## GIF Studio
+
+<!-- SCREENSHOT: GIF Studio with timeline and captions -->
+
+Drop in MP4, MOV, WebM, MKV or AVI files, GIFs or photos and put them on a timeline. You can trim, split, reorder and undo, and clips snap into place. For loops there's reverse, ping-pong, speed and end-to-start blending, which hides the jump back to the start.
+
+Captions get top and bottom bars plus up to 8 extra text layers, and the text sizes itself to fit. You also choose the canvas size, crop, FPS and palette. The Discord and X presets know their size limits, and paired export makes a Discord version and an X version at once. You can save your own GIF recipes and caption styles, and the preview plays the actual encoded GIF.
+
+## Export
+
+Save as PNG, JPEG or WebP. The preview shows the real file, its size and how it compares to the original. Set a size limit (1, 5, 10 MB or your own) and Framewell picks the best quality under it, shrinking the picture only if it has to. Batch naming covers prefixes, suffixes, numbered names and subfolders, and existing files are never overwritten. You can also keep a second copy without the watermark.
+
+## Privacy
+
+GPS, camera, date and software tags are stripped unless you turn that off. The metadata inspector lists anything that could identify you, with its value, so you can check before you post. All editing happens on your PC, and your photos and videos are never uploaded.
+
+## VRChat Gallery
+
+<!-- SCREENSHOT: VRChat Gallery -->
+
+The gallery finds your VRChat picture folders on any drive. Tiles appear at their final size right away and sharpen as they load, so the layout doesn't jump around. Pick photos from different months and send them to the editor together.
+
+## Projects and recovery
+
+Save a `.framewell` project with your edits, watermarks and GIF timelines and open it again later. If the app closes unexpectedly, autosave brings everything back. Starting fresh gives you 30 seconds to undo, and if you moved your original files, you can relink them.
+
+## Everything else
+
+- Dark interface with an icon rail, one panel section at a time and smooth animations
+- Updates install themselves, are signature-checked and wait until your work is saved
+- Your Discord name and avatar in the account card
+- Works offline for up to 7 days
+
+## Rewritten in Rust
+
+Version 0.16 is a full rewrite. The old version was an Electron app with a whole browser bundled in. The new one runs on a Rust engine in a much lighter window. All the features came over, and I tested the new engine against the old one on hundreds of images to make sure exports come out the same.
+
+Measured on the same Windows PC, median of 5 runs:
+
+| | 0.14.1 (Electron) | 0.16.0 (Rust) |
+| --- | --- | --- |
+| Download | 167 MiB | 55 MiB |
+| Installed size | 609 MiB | 213 MiB |
+| Memory 30 s after start | 116 MB | 87 MB |
+| Startup | 0.75 s | 0.97 s |
+| GIF export, 10 s 1080p clip, Discord HQ | 25 s | 26.5 s |
+
+It's about a third of the size and uses a quarter less memory, though it starts a little slower. GIF export takes about as long because both versions use the same FFmpeg, and the GIFs come out identical.
+
+## Getting started
+
+1. Request access and download the installer at [vrchat.rezzyowo.net/projects/framewell](https://vrchat.rezzyowo.net/projects/framewell)
+2. Run the installer
+3. Paste your key when Framewell opens
+
+Exports go to `Pictures\Framewell Pictures` and `Videos\Framewell Videos`, in a folder per month, unless you pick somewhere else. Your original files are never changed.
+
+You need Windows 10 or 11 (64-bit) and the Microsoft Edge WebView2 Runtime. Windows 11 already has it, and the installer tells you if it's missing.
+
+## Who gets access
+
+Framewell is my personal program and I don't sell it. It's free and non-commercial, and I share it with friends and people I pick. Supporting me on [Patreon](https://www.patreon.com/cw/RezzyOwO) makes it more likely you'll get access, but it isn't a guarantee. Please keep your key to yourself.
+
+The app only connects to GitHub to check for updates and to vrchat.rezzyowo.net to check your key. Your pictures stay on your PC.
+
+---
+
+<p align="center">
+  Made by <a href="https://x.com/RezzyOwO">RezzyOwO</a> · © RezzyOwO, all rights reserved · <a href="LICENSE">License</a> · <a href="THIRD-PARTY-NOTICES.md">Third-party notices</a>
+</p>
