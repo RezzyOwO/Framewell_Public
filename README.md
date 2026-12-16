@@ -107,6 +107,12 @@ The installer isn't code-signed yet, so SmartScreen warns about it. Click **More
 </details>
 
 <details>
+<summary><b>How do I know my download is the real one?</b></summary>
+
+Every release lists the installer's SHA-256 checksum. Run `Get-FileHash .\Framewell-0.16.0-Setup.exe` in PowerShell and compare. Updates are also signature-checked by the app before they install. More in [SECURITY.md](SECURITY.md).
+</details>
+
+<details>
 <summary><b>Can I use my key on another PC?</b></summary>
 
 Each key works on a limited number of PCs. If you hit the limit, remove an old PC from your account on vrchat.rezzyowo.net or ask me on Discord.
@@ -146,7 +152,24 @@ Open an [issue](https://github.com/RezzyOwO/Framewell_Public/issues/new/choose) 
 
 Framewell is my personal program and I don't sell it. It's free and non-commercial, and I share it with friends and people I pick. Supporting me on [Patreon](https://www.patreon.com/cw/RezzyOwO) makes it more likely you'll get access, but it isn't a guarantee. Please keep your key to yourself.
 
-The app only connects to GitHub to check for updates and to vrchat.rezzyowo.net to check your key. Your pictures stay on your PC.
+## 🔐 What Framewell sends, and why
+
+Framewell never uploads your photos, videos, projects or anything you make with it. It only talks to two places.
+
+**vrchat.rezzyowo.net, to check your key.** Keys are personal and work on a limited number of PCs, so the app needs a way to tell PCs apart. When you enter your key, and then about once a day while you're online, it sends:
+
+| What | Why |
+| --- | --- |
+| Your license key | To check that it's valid |
+| A PC ID | So your key stays tied to your own PCs. It's a scrambled one-way code made from your Windows installation ID, and it can't be turned back into anything about you |
+| Your PC's name (for example "GAMING-PC") | So you can tell your PCs apart if you ever need to free a slot |
+| The Framewell version | So I know which versions are still in use and when it's safe to drop old ones |
+
+Like any website, the server also sees your IP address while it answers. What comes back is a small signed pass that lets Framewell run offline for up to 7 days, plus the Discord name and avatar linked to your key for the account card. Nothing else is collected. There are no ads, no tracking and no analytics, and nothing is sold or shared.
+
+**GitHub, to check for updates.** Framewell asks this repo's releases page whether a newer version exists and downloads it from there. GitHub handles that request like any other download.
+
+If you want your key and PCs removed, ask me on [Discord](https://discord.gg/yU4qyZxZmV).
 
 ---
 
