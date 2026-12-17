@@ -1,5 +1,9 @@
 # 📝 Changelog
 
+## 0.17.1 · December 2026
+
+- Updates keep working after the download page moves to a new address. Install this one before then so future updates reach you automatically.
+
 ## 0.17.0 · December 2026
 
 - 🐞 **Report a problem.** A new button in Settings and on every error message, and an offer to send a report after a crash. You can see exactly what's sent.
